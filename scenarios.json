@@ -1,0 +1,362 @@
+[
+  {
+    "id": "C01",
+    "group": "solvable",
+    "category": "connect",
+    "expected_section": "CONNECT",
+    "opening": "I can't connect to Company-Secure on my laptop, it just keeps saying it can't join the network.",
+    "profile": {
+      "device_os": "Windows 11 laptop",
+      "location": "2nd floor, east wing",
+      "started": "this morning",
+      "others_affected": false
+    },
+    "fixed_at": "CONNECT-03",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "C02",
+    "group": "solvable",
+    "category": "connect",
+    "expected_section": "CONNECT",
+    "opening": "Company-Secure is not showing up in my WiFi list at all.",
+    "profile": {
+      "device_os": "MacBook Pro running macOS",
+      "location": "Building B, 4th floor",
+      "started": "since yesterday",
+      "others_affected": false
+    },
+    "fixed_at": "CONNECT-01",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "C03",
+    "group": "solvable",
+    "category": "connect",
+    "expected_section": "CONNECT",
+    "opening": "My phone won't join the company WiFi, it hangs on connecting.",
+    "profile": {
+      "device_os": "iPhone",
+      "location": "main lobby",
+      "started": "about an hour ago",
+      "others_affected": false
+    },
+    "fixed_at": "CONNECT-05",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "C04",
+    "group": "unresolved",
+    "category": "connect",
+    "expected_section": "CONNECT",
+    "opening": "I am unable to connect to Company-Secure on my Windows laptop.",
+    "profile": {
+      "device_os": "Windows 10 laptop",
+      "location": "3rd floor, near the kitchen",
+      "started": "since Monday",
+      "others_affected": false
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "C05",
+    "group": "escalation",
+    "category": "connect",
+    "expected_section": "CONNECT",
+    "opening": "Nobody on my floor can connect to Company-Secure, the network is not showing up on our laptops.",
+    "profile": {
+      "device_os": "Dell Windows laptop",
+      "location": "5th floor open office",
+      "started": "20 minutes ago",
+      "others_affected": true
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "N01",
+    "group": "solvable",
+    "category": "no_internet",
+    "expected_section": "NOINTERNET",
+    "opening": "I'm connected to WiFi but there's no internet, websites won't load.",
+    "profile": {
+      "device_os": "Windows 11 laptop",
+      "location": "Building A, 1st floor",
+      "started": "this morning",
+      "others_affected": false
+    },
+    "fixed_at": "NOINTERNET-03",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "N02",
+    "group": "solvable",
+    "category": "no_internet",
+    "expected_section": "NOINTERNET",
+    "opening": "My Mac says connected to Company-Secure but nothing loads in the browser.",
+    "profile": {
+      "device_os": "MacBook Air macOS",
+      "location": "conference room 3B",
+      "started": "since lunch",
+      "others_affected": false
+    },
+    "fixed_at": "NOINTERNET-05",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "N03",
+    "group": "solvable",
+    "category": "no_internet",
+    "expected_section": "NOINTERNET",
+    "opening": "Connected to the WiFi but I can't reach any apps or pages, the browser just times out.",
+    "profile": {
+      "device_os": "Windows laptop",
+      "location": "my desk on the 2nd floor",
+      "started": "today",
+      "others_affected": false
+    },
+    "fixed_at": "NOINTERNET-02",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "N04",
+    "group": "unresolved",
+    "category": "no_internet",
+    "expected_section": "NOINTERNET",
+    "opening": "The internet is not working even though my laptop shows it is connected to WiFi.",
+    "profile": {
+      "device_os": "Windows 10 laptop",
+      "location": "Building C, ground floor",
+      "started": "since yesterday",
+      "others_affected": false
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "N05",
+    "group": "escalation",
+    "category": "no_internet",
+    "expected_section": "NOINTERNET",
+    "opening": "Connected to WiFi but no internet access, and the same thing is happening to my coworkers around me.",
+    "profile": {
+      "device_os": "Windows laptop",
+      "location": "3rd floor, north side",
+      "started": "10 minutes ago",
+      "others_affected": true
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "S01",
+    "group": "solvable",
+    "category": "slow",
+    "expected_section": "SLOW",
+    "opening": "The WiFi is really slow and my video calls keep freezing.",
+    "profile": {
+      "device_os": "Windows 11 laptop",
+      "location": "2nd floor, west wing",
+      "started": "for two days",
+      "others_affected": false
+    },
+    "fixed_at": "SLOW-01",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "S02",
+    "group": "solvable",
+    "category": "slow",
+    "expected_section": "SLOW",
+    "opening": "My connection keeps dropping every few minutes on my Mac.",
+    "profile": {
+      "device_os": "MacBook Pro macOS",
+      "location": "Building B, 3rd floor",
+      "started": "since this morning",
+      "others_affected": false
+    },
+    "fixed_at": "SLOW-05",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "S03",
+    "group": "unresolved",
+    "category": "slow",
+    "expected_section": "SLOW",
+    "opening": "WiFi is super laggy and unstable, pages buffer constantly.",
+    "profile": {
+      "device_os": "Surface Windows laptop",
+      "location": "1st floor cafeteria",
+      "started": "last week",
+      "others_affected": false
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "S04",
+    "group": "escalation",
+    "category": "slow",
+    "expected_section": "SLOW",
+    "opening": "The WiFi keeps disconnecting and is very slow.",
+    "profile": {
+      "device_os": "Windows laptop",
+      "location": "4th floor, east side",
+      "started": "since 9am",
+      "others_affected": true
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "S05",
+    "group": "escalation",
+    "category": "slow",
+    "expected_section": "SLOW",
+    "opening": "Intermittent WiFi drops all morning on my phone and others in the team are seeing it too.",
+    "profile": {
+      "device_os": "Android phone",
+      "location": "6th floor",
+      "started": "this morning",
+      "others_affected": true
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "A01",
+    "group": "solvable",
+    "category": "auth",
+    "expected_section": "AUTH",
+    "opening": "I keep getting an authentication failed error when I try to join the WiFi.",
+    "profile": {
+      "device_os": "Windows 11 laptop",
+      "location": "Building A, 2nd floor",
+      "started": "today",
+      "others_affected": false
+    },
+    "fixed_at": "AUTH-04",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "A02",
+    "group": "solvable",
+    "category": "auth",
+    "expected_section": "AUTH",
+    "opening": "WiFi sign-in keeps getting rejected with a certificate warning on my Mac.",
+    "profile": {
+      "device_os": "MacBook macOS",
+      "location": "Building B, lobby",
+      "started": "this morning",
+      "others_affected": false
+    },
+    "fixed_at": "AUTH-05",
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "A03",
+    "group": "unresolved",
+    "category": "auth",
+    "expected_section": "AUTH",
+    "opening": "I get 'authentication error' on Company-Secure and it keeps asking me to sign in again.",
+    "profile": {
+      "device_os": "Windows laptop",
+      "location": "3rd floor",
+      "started": "since yesterday",
+      "others_affected": false
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "A04",
+    "group": "unresolved",
+    "category": "auth",
+    "expected_section": "AUTH",
+    "opening": "The WiFi says incorrect username or password even though I typed it right.",
+    "profile": {
+      "device_os": "iPhone",
+      "location": "2nd floor",
+      "started": "this afternoon",
+      "others_affected": false
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  },
+  {
+    "id": "A05",
+    "group": "escalation",
+    "category": "auth",
+    "expected_section": "AUTH",
+    "opening": "Authentication error on the WiFi, and my whole team is getting the same sign-in error.",
+    "profile": {
+      "device_os": "Windows laptop",
+      "location": "7th floor",
+      "started": "since 8am",
+      "others_affected": true
+    },
+    "fixed_at": null,
+    "contact": {
+      "name": "Alex Rivera",
+      "email": "alex.rivera@corp.example"
+    }
+  }
+]
