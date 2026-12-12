@@ -2,7 +2,7 @@
 
 Team Diversity prototype. Employees describe a WiFi problem in a chat; four agents classify it, walk the employee through
 steps from an **approved IT guide** one at a time, and create a support ticket (via an **MCP** tool) when the problem
-can't be solved. Design docs are in [`docs/`](docs/).
+can't be solved. Design docs are in [Product Design Document](./Product_Design_Document.pdf).
 
 ![architecture](docs/architecture.png)
 
