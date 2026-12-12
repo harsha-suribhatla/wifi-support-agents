@@ -14,7 +14,7 @@ can't be solved. Design docs are in [Product Design Document](./Product_Design_D
 | Escalation | `src/agents/escalation.py` | Outage detection, priority, handoff summary |
 | Workflow | `src/agents/workflow.py` | Creates the ticket through the MCP server; on failure tells the employee and shows helpdesk contact |
 
-![workflow](docs/workflow.png)
+![Workflow](./workflow.png)
 
 ## Quick start
 
