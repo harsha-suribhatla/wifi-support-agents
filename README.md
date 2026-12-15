@@ -1,3 +1,11 @@
+## Project Documentation
+
+- Product Design Document - [Link](./Product_Design_Document.pdf)
+- System Design Document - [Link](./System%20Design%20Document.pdf)
+- Helpdesk Prototype Outputs - [Link](./Helpdesk%20Prototype%20Outputs.pdf)
+- Scaling Note - [Link](./Scaling%20Note%20-%20WiFi%20Support%20Agents.docx)
+- Workflow Diagram - [Link](./workflow.png)
+
 # WiFi & Network Troubleshooting: Multi-Agent Support System
 
 Team Diversity prototype. Employees describe a WiFi problem in a chat; four agents classify it, walk the employee through
