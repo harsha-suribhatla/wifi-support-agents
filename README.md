@@ -4,6 +4,7 @@ Team Diversity prototype. Employees describe a WiFi problem in a chat; four agen
 steps from an **approved IT guide** one at a time, and create a support ticket (via an **MCP** tool) when the problem
 can't be solved. Design docs are in [Product Design Document](./Product_Design_Document.pdf).
 
+[Helpdesk Prototype Outputs](./Helpdesk%20Prototype%20Outputs.pdf) shows screenshots from two runs of the WiFi helpdesk. In the first, the employee restores their connection after two troubleshooting steps. In the second, all six steps fail, and the prototype creates a mock support ticket with a record of what the employee tried.
 
 ## Agents (orchestrated with LangGraph, see `src/graph.py`)
 
