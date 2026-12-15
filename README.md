@@ -6,6 +6,8 @@ can't be solved. Design docs are in [Product Design Document](./Product_Design_D
 
 [Helpdesk Prototype Outputs](./Helpdesk%20Prototype%20Outputs.pdf) shows screenshots from two runs of the WiFi helpdesk. In the first, the employee restores their connection after two troubleshooting steps. In the second, all six steps fail, and the prototype creates a mock support ticket with a record of what the employee tried.
 
+[Scaling Note](./Scaling%20Note%20-%20WiFi%20Support%20Agents.docx) explains how the WiFi helpdesk prototype can scale into an enterprise-wide IT support system. It outlines how the multi-agent architecture supports expansion into other IT issues, improvements to RAG, integration with enterprise ticketing systems through MCP, and upgrades to infrastructure and security.
+
 ## Agents (orchestrated with LangGraph, see `src/graph.py`)
 
 | Agent | File | Job |
